@@ -14,10 +14,10 @@
 Summary:	File manager for the GNOME desktop environment
 Name:		nautilus
 Version:	51.2
-Release:	1
+Release:	2
 Group:		File tools
 License:	GPLv2+
-Url:		https://www.gnome.org/projects/nautilus/
+Url:		https://wiki.gnome.org/Apps/Nautilus
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/nautilus/%{url_ver}/%{name}-%{version}.tar.xz
 
 # Not merged (and probably won't be)
